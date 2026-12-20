@@ -46,7 +46,7 @@
 <header>
   <div class="wrap">
     <h1>Privacy Policy</h1>
-    <p>LN Board - AI Keyboard · Last updated: 13 December 2026</p>
+    <p>LN Board - AI Keyboard · Last updated: 20 December 2026</p>
   </div>
 </header>
 
@@ -77,6 +77,7 @@
       <li>A backup file contains your phrases, shop details, price list, clipboard history, calendar reminders, learned words and settings. Share it only with people you trust.</li>
       <li>Automatic backup to the Download/VietKey folder on your phone (on Android 9 and older: the private folder of the app) is on by default; you can turn it off on the Backup &amp; restore screen.</li>
       <li>If you turn on Google Drive backup, the app asks for the “drive.appdata” permission and only reads and writes its own backup file in the app’s private folder in your Google Drive. It cannot see your other files. LN Global cannot access this backup.</li>
+      <li>If you tap “Sync learned words across devices”, the app downloads its own latest backup from that same private folder, merges the learned words into this phone and uploads a new backup. Nothing leaves your own Google Drive.</li>
       <li>You can remove this permission at myaccount.google.com, under connections to third-party apps and services, and delete the app’s hidden data under Manage apps in Google Drive.</li>
     </ul>
   </section>
@@ -85,6 +86,7 @@
     <ul>
       <li>Translation and reading text in photos are done on your phone by Google ML Kit. The text to translate, the photos and the text in them are not sent out.</li>
       <li>The app downloads the translation module and language packs from Google the first time you use them.</li>
+      <li>The word dictionary (Dictionary tool) downloads a language pack only when you ask for that language, from this website (vanlynguyen89-maker.github.io). Nothing you type and no personal data is sent; only the request for the file itself, as for any web page. The dictionary data comes from Wiktionary (kaikki.org), licensed CC BY-SA 4.0.</li>
       <li>Google ML Kit may send Google device information, app information, an installation identifier, and performance and error figures for diagnostics and usage analytics. Details: <a href="https://developers.google.com/ml-kit/terms">developers.google.com/ml-kit/terms</a></li>
     </ul>
   </section>
@@ -92,6 +94,7 @@
     <h2>5. Voice typing</h2>
     <ul>
       <li>The microphone is used only when you tap or hold the microphone button and have given permission.</li>
+      <li>“Read aloud” passes the text in the box to the text-to-speech engine on your phone. LN Global does not receive it.</li>
       <li>Your speech is handed to the speech recognition service on your phone (usually Google’s) to be turned into text. That service may send audio to its servers under its own policy. The app does not record or store audio, and LN Global does not receive it.</li>
     </ul>
   </section>
@@ -102,6 +105,8 @@
       <li>Photos you pick to read text from or to use as a keyboard background are used only on your phone. The app does not look at other photos.</li>
       <li>Payment QR codes and order pictures are made on your phone and are sent only when you tap to send them to the chat app you are using.</li>
       <li>When you scan a bank QR code, the app checks which common banking or wallet apps are installed so you can choose one to open. This list is not stored or sent.</li>
+      <li>For MB Bank, BIDV, VietinBank, ACB and OCB, tapping the app opens its transfer screen already filled in through the free VietQR deeplink service (dl.vietqr.io, run by Casso). To do this, the receiver’s account number and bank, the amount, the transfer note and the receiver’s name from the scanned code are sent to that service, only when you tap. For other apps nothing is sent.</li>
+      <li>After you scan a bank account, an ID card or a contact card, the keyboard keeps those details in memory for 15 minutes so you can paste each one into the right box with one tap. They are never saved or sent, and you can close them at any time.</li>
     </ul>
   </section>
   <section>
@@ -118,8 +123,12 @@
     <p>Payments are handled by Google Play. The app only receives the status of your purchase to unlock features, never your card or payment account details.</p>
   </section>
   <section>
-    <h2>9. Notifications</h2>
-    <p>Calendar reminders you set are created on your phone. You can turn them off in your phone’s settings.</p>
+    <h2>9. Notifications, reminders and exchange rates</h2>
+    <ul>
+      <li>Calendar reminders and reminders you type or speak are created on your phone. To ring on time the app uses the exact alarm permission. You can turn reminders off in your phone’s settings.</li>
+      <li>The conversion tool downloads public exchange-rate lists: Vietcombank’s official rates (portal.vietcombank.com.vn, at most every 30 minutes), the European Central Bank reference rates (api.frankfurter.app) and a public currency table (cdn.jsdelivr.net or currency-api.pages.dev). Nothing you type and no personal data is sent; only the request itself, as for any web page.</li>
+      <li>When you copy a one-time code, card number or password, the keyboard shows a Paste button and clears it from the clipboard after 90 seconds. Such items are never saved in clipboard history. In incognito mode the keyboard learns no words and keeps no clipboard history.</li>
+    </ul>
   </section>
   <section>
     <h2>10. Children</h2>
